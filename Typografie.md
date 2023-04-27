@@ -1,0 +1,3 @@
+Berlin Typography [dt./engl.]: Ein visueller Streifzug durch die Stadt / A Visual Stroll Through the City. - [Straßenschilder, Ladenschilder & Schriftzüge] Gebundene Ausgabe – Illustriert, 29. März 2021
+Englisch Ausgabe  von [Jesse Simon](https://www.amazon.de/Jesse-Simon/e/B08WPVWXTH/ref=dp_byline_cont_book_1) (Autor), [Christoph Amend](https://www.amazon.de/s/ref=dp_byline_sr_book_2?ie=UTF8&field-author=Christoph+Amend&text=Christoph+Amend&sort=relevancerank&search-alias=books-de) (Vorwort)
+https://www.amazon.de/Berlin-Typography-engl-Stra%C3%9Fenschilder-Ladenschilder/dp/3791387030/ref=sr_1_276?Adv-Srch-Books-Submit.x=42&Adv-Srch-Books-Submit.y=8&__mk_de_DE=%C3%85M%C3%85Z%C3%95%C3%91&qid=1682577519&refinements=p_30%3APrestel+Verlag&s=books&sr=1-276&unfiltered=1
