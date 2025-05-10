@@ -18,5 +18,7 @@ Wir spenden einen Teil der Gesamterlöse laufend an:
 amazon 10.000 - 2.241;1022;210;91
 
 ### Buch-rettet-Leben e.V.
+kommerzieller Verein der ein Teil der Verkaufserlöse spendet
+Verkauf im eigenen Laden, amazon und bei DM in Franken 
 https://www.amazon.de/sp?ie=UTF8&seller=AER36KLDXB2S1&isAmazonFulfilled=0&asin=3423209690&ref_=olp_merch_name_6
 amazon 10.000 - 20.000;419;108;31
